@@ -61,7 +61,7 @@ struct DisciplineJourneyShellView: View {
 
     private func scheduleSplashDismissal() {
         guard !didDismissSplash else { return }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.05) {
+        DispatchQueue.main.asyncAfter(deadline: .now() + 2.1) {
             didDismissSplash = true
             withAnimation(.easeInOut(duration: 0.25)) {
                 showsSplash = false
